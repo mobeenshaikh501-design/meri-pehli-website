@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Meri Pehli Website</title>
+<style>
+body { background-color: lightyellow; text-align: center; font-family: Arial; }
+h1 { color: blue; }
+h2 { color: green; }
+p { color: black; font-size: 20px; }
+img { border: 5px solid red; border-radius: 20px; }
+button { background-color: orange; color: white; padding: 10px; font-size: 18px; border-radius: 10px; }
+</style>
+</head>
+<body>
+
+<h1>Namaste! Meri pehli website me aapka swagat hai.</h1>
+<p>Yeh meri pehli website hai.</p>
+
+<img src="photo.jpg" width="200">
+
+<h2>Mere Baare Me</h2>
+<p>Mera naam - Mobeen Shaikh hai</p>
+<p>Mai UP se hu, SSC ki taiyari kar raha hu.</p>
+
+<h2>Contact Karo</h2>
+<p>Email - Yaha apna email likho</p>
+
+<button>Mujhse Dosti Karo</button>
+
+</body>
+</html>
